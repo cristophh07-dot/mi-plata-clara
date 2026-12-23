@@ -4,11 +4,11 @@ SIN_CLASIFICAR = "Sin clasificar"
 
 CATEGORIAS = [
     # Entra plata
-    "Salario", "Rendimientos",
+    "Salario", "Rendimientos", "Reembolsos",
     # Sale plata
     "Domicilios", "Mercado", "Restaurantes", "Snacks y café",
     "Transporte", "Viajes", "Vivienda y servicios", "Suscripciones",
-    "Ropa", "Salud", "Educación", "Entretenimiento", "Impuestos y comisiones",
+    "Ropa", "Compras varias", "Salud", "Educación", "Entretenimiento", "Impuestos y comisiones",
     # Ni una ni otra
     "Personas", "Transferencia propia",
     SIN_CLASIFICAR,
@@ -40,6 +40,7 @@ COMERCIOS = [
     ("mattelsa", "Ropa"),
     ("cruz verde", "Salud"),
     ("nomina", "Salario"),
+    ("reembolso realizado", "Reembolsos"),
     ("rendimiento total", "Rendimientos"),
     ("impuesto del 4x1000", "Impuestos y comisiones"),
     ("costos por retiro", "Impuestos y comisiones"),
