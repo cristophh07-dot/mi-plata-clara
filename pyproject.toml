@@ -1,7 +1,7 @@
 [project]
 name = "mi-plata-clara"
 version = "0.1.0"
-dependencies = ["pandas"]
+dependencies = ["pandas", "pdfplumber"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
